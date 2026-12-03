@@ -8,6 +8,10 @@ toc: true
 excerpt: 学生管理面板
 ---
 
+# 启动流程
+
+automator
+
 # 环境配置
 
 最开始的 source 导致了很多重复项：
